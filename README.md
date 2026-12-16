@@ -21,6 +21,3 @@ Learning embedded C for ESP.
 
 
 See pinned repositories for showcased projects.
-
-### Github Stats:
-[![Octopedibus' GitHub stats](https://github-stats-extended.vercel.app/api?username=eightlimbed&&hide_border=true&&disable_animations=true&&hide_title=true)](https://github.com/anuraghazra/github-readme-stats)
